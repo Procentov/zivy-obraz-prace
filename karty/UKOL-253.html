@@ -59,7 +59,7 @@ a{color:#0b3d91}
 
 <div data-pole="stav-ted">
 <h2>Stav teď</h2>
-<a class="stav-ted-item now" data-stav-ted="now" data-bod-id="N1" href="#bod-N1">▶ Pravdivý zdroj</a>
+<a class="stav-ted-item now" data-stav-ted="now" data-bod-id="N2" href="#bod-N2">▶ Oprava naší stránky</a>
 </div>
 
 <div class="legenda">
@@ -401,7 +401,7 @@ a{color:#0b3d91}
   <div class="skupina-radek" data-g="g7" data-open="0" onclick="openGroup('g7')">
     <span class="g-num">7.</span>
     <span class="g-nazev">Co zbývá</span>
-    <span class="g-pocet">hotovo 0/5</span>
+    <span class="g-pocet">hotovo 0/4</span>
     <span class="g-pasek">▫▫▫▫▫▫▫▫▫▫</span>
     <span class="g-znacky">▶ </span>
   </div>
@@ -413,26 +413,14 @@ a{color:#0b3d91}
     </div>
     <div class="body-seznam">
       
-<div class="bod" data-bod="N1" data-stav="n" data-text="surovy" id="bod-N1">
-  <div class="bod-radek" onclick="toggleBod('N1')">
+<div class="bod" data-bod="N2" data-stav="n" data-text="surovy" id="bod-N2">
+  <div class="bod-radek" onclick="toggleBod('N2')">
     <span class="znacka">▶</span>
-    <span class="bod-nazev">Pravdivý zdroj</span>
+    <span class="bod-nazev">Oprava naší stránky</span>
     <span class="stav-slovo">teď se dělá</span>
   </div>
-  <div class="bod-detail" id="detail-N1" hidden>
-    <p>Teď se na tom pracuje.</p>
-    
-  </div>
-</div>
-
-<div class="bod" data-bod="N2" data-stav="w" data-text="surovy" id="bod-N2">
-  <div class="bod-radek" onclick="toggleBod('N2')">
-    <span class="znacka">◻</span>
-    <span class="bod-nazev">Oprava naší stránky</span>
-    <span class="stav-slovo">čeká na pořadí</span>
-  </div>
   <div class="bod-detail" id="detail-N2" hidden>
-    <p>Čeká, až na něj přijde řada.</p>
+    <p>Teď se na tom pracuje.</p>
     
   </div>
 </div>
@@ -474,6 +462,38 @@ a{color:#0b3d91}
 </div>
     </div>
     <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g7')">▲ Sbalit skupinu</div>
+  </div>
+</section>
+
+<section class="skupina" data-skupina="g8">
+  <div class="skupina-radek" data-g="g8" data-open="0" onclick="openGroup('g8')">
+    <span class="g-num">8.</span>
+    <span class="g-nazev">Už hotovo</span>
+    <span class="g-pocet">hotovo 1/1</span>
+    <span class="g-pasek">▪▪▪▪▪▪▪▪▪▪</span>
+    <span class="g-znacky"></span>
+  </div>
+  <div class="skupina-ramecek" data-g="g8" hidden>
+    <div class="skupina-hlavicka" onclick="closeGroup('g8')">
+      <span class="g-nazev">8. Už hotovo</span>
+      <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
+        onclick="event.stopPropagation(); closeGroup('g8')">✕</button>
+    </div>
+    <div class="body-seznam">
+      
+<div class="bod" data-bod="N1" data-stav="d" data-text="surovy" id="bod-N1">
+  <div class="bod-radek" onclick="toggleBod('N1')">
+    <span class="znacka">✔</span>
+    <span class="bod-nazev">Pravdivý zdroj</span>
+    <span class="stav-slovo">hotovo</span>
+  </div>
+  <div class="bod-detail" id="detail-N1" hidden>
+    <p>Hotovo.</p>
+    
+  </div>
+</div>
+    </div>
+    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g8')">▲ Sbalit skupinu</div>
   </div>
 </section>
 </main>
