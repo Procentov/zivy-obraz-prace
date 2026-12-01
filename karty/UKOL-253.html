@@ -59,7 +59,7 @@ a{color:#0b3d91}
 
 <div data-pole="stav-ted">
 <h2>Stav teď</h2>
-<p class="stav-ted-prazdno">Nic teď neběží a nic nečeká na tebe.</p>
+<a class="stav-ted-item now" data-stav-ted="now" data-bod-id="N1" href="#bod-N1">▶ Pravdivý zdroj</a>
 </div>
 
 <div class="legenda">
@@ -394,6 +394,86 @@ a{color:#0b3d91}
 </div>
     </div>
     <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g6')">▲ Sbalit skupinu</div>
+  </div>
+</section>
+
+<section class="skupina" data-skupina="g7">
+  <div class="skupina-radek" data-g="g7" data-open="0" onclick="openGroup('g7')">
+    <span class="g-num">7.</span>
+    <span class="g-nazev">Co zbývá</span>
+    <span class="g-pocet">hotovo 0/5</span>
+    <span class="g-pasek">▫▫▫▫▫▫▫▫▫▫</span>
+    <span class="g-znacky">▶ </span>
+  </div>
+  <div class="skupina-ramecek" data-g="g7" hidden>
+    <div class="skupina-hlavicka" onclick="closeGroup('g7')">
+      <span class="g-nazev">7. Co zbývá</span>
+      <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
+        onclick="event.stopPropagation(); closeGroup('g7')">✕</button>
+    </div>
+    <div class="body-seznam">
+      
+<div class="bod" data-bod="N1" data-stav="n" data-text="surovy" id="bod-N1">
+  <div class="bod-radek" onclick="toggleBod('N1')">
+    <span class="znacka">▶</span>
+    <span class="bod-nazev">Pravdivý zdroj</span>
+    <span class="stav-slovo">teď se dělá</span>
+  </div>
+  <div class="bod-detail" id="detail-N1" hidden>
+    <p>Teď se na tom pracuje.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="N2" data-stav="w" data-text="surovy" id="bod-N2">
+  <div class="bod-radek" onclick="toggleBod('N2')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Oprava naší stránky</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-N2" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="N3" data-stav="w" data-text="surovy" id="bod-N3">
+  <div class="bod-radek" onclick="toggleBod('N3')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Asana: Mirek dokončí připojení a zapne zkušební verzi; skript přelévá tytéž…</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-N3" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="N4" data-stav="w" data-text="surovy" id="bod-N4">
+  <div class="bod-radek" onclick="toggleBod('N4')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Týden naostro 3.–9. 12. 2026</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-N4" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="N5" data-stav="w" data-text="surovy" id="bod-N5">
+  <div class="bod-radek" onclick="toggleBod('N5')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Výběr 10. 12. 2026</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-N5" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+    </div>
+    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g7')">▲ Sbalit skupinu</div>
   </div>
 </section>
 </main>
