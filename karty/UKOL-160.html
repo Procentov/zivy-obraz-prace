@@ -56,10 +56,14 @@ a{color:#0b3d91}
 <body data-karta="UKOL-160">
 <a class="zavrit-stranku" data-zavrit-stranku href="https://procentov.github.io/zivy-obraz-prace/prace/" aria-label="Zavřít">✕</a>
 <main data-pilot="v4" data-karta="UKOL-160">
-
+<div class="modul rozhodni" data-modul="rozhodnuti-karty"><p class="lab">👤 Čeká na tebe – rozhodni tady</p><p data-pole="otazka">Faktury Breezara za rijen a listopad jsou na Disku pro ucetni, ale vystavene na &#x27;Procentov Procentov&#x27; bez firmy a ICO, ucetni je nemusi uznat. Otazka: doplnim v portalu Breezara (Stripe) fakturacni udaje firmy? 1 = ano, doplnim nazev firmy, adresu a ICO z obchodnich podminek webu a pristi faktury uz budou spravne…</p><div class="volby">
+<a data-volba="1" class="volba doporucena" target="_blank" rel="noopener" href="https://github.com/Procentov/zivy-obraz-prace/issues/new?title=ODPOVED+UKOL-160+karta+1&amp;body=Volba+1+%3D+potvrzuji+%E2%80%93+je%C4%8F+podle+n%C3%A1vrhu.+Karta+UKOL-160%2C+krok+karta.%0ATukni+na+Create+%28Vytvorit%29+a+hotovo%2C+pocitac+v+kancelari+to+do+minuty+preda+stroji.">1. potvrzuji – jeď podle návrhu</a>
+<a data-volba="2" class="volba" target="_blank" rel="noopener" href="https://github.com/Procentov/zivy-obraz-prace/issues/new?title=ODPOVED+UKOL-160+karta+2&amp;body=Volba+2+%3D+ne%2C+nejd%C5%99%C3%ADv+to+uprav.+Karta+UKOL-160%2C+krok+karta.%0ATukni+na+Create+%28Vytvorit%29+a+hotovo%2C+pocitac+v+kancelari+to+do+minuty+preda+stroji.">2. ne, nejdřív to uprav</a>
+<a data-volba="3" class="volba" target="_blank" rel="noopener" href="https://github.com/Procentov/zivy-obraz-prace/issues/new?title=ODPOVED+UKOL-160+karta+3&amp;body=Volba+3+%3D+jin%C3%A1+odpov%C4%9B%C4%8F+%E2%80%93+nadiktuju+ji.+Karta+UKOL-160%2C+krok+karta.%0ATukni+na+Create+%28Vytvorit%29+a+hotovo%2C+pocitac+v+kancelari+to+do+minuty+preda+stroji.">3. jiná odpověď – nadiktuju ji</a>
+</div></div>
 <div data-pole="stav-ted">
 <h2>Stav teď</h2>
-<p class="stav-ted-prazdno">Nic teď neběží a nic nečeká na tebe.</p>
+<p class="stav-ted-item ceka" data-stav-ted="karta">👤 Čeká na tvoje rozhodnutí – viz nahoře.</p>
 </div>
 
 <div class="legenda">
@@ -76,60 +80,16 @@ a{color:#0b3d91}
 <section class="skupina" data-skupina="g1">
   <div class="skupina-radek" data-g="g1" data-open="0" onclick="openGroup('g1')">
     <span class="g-num">1.</span>
-    <span class="g-nazev">Co zbývá</span>
-    <span class="g-pocet">hotovo 0/2</span>
-    <span class="g-pasek">▫▫▫▫▫▫▫▫▫▫</span>
+    <span class="g-nazev">Už hotovo</span>
+    <span class="g-pocet">hotovo 14/14</span>
+    <span class="g-pasek">▪▪▪▪▪▪▪▪▪▪</span>
     <span class="g-znacky"></span>
   </div>
   <div class="skupina-ramecek" data-g="g1" hidden>
     <div class="skupina-hlavicka" onclick="closeGroup('g1')">
-      <span class="g-nazev">1. Co zbývá</span>
+      <span class="g-nazev">1. Už hotovo</span>
       <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
         onclick="event.stopPropagation(); closeGroup('g1')">✕</button>
-    </div>
-    <div class="body-seznam">
-      
-<div class="bod" data-bod="K5" data-stav="w" data-text="titulky" id="bod-K5">
-  <div class="bod-radek" onclick="toggleBod('K5')">
-    <span class="znacka">◻</span>
-    <span class="bod-nazev">Vypnutí Smartsuppu a uložení historie</span>
-    <span class="stav-slovo">čeká na pořadí</span>
-  </div>
-  <div class="bod-detail" id="detail-K5" hidden>
-    <p>Čeká, až na něj přijde řada.</p>
-    
-  </div>
-</div>
-
-<div class="bod" data-bod="K6" data-stav="w" data-text="titulky" id="bod-K6">
-  <div class="bod-radek" onclick="toggleBod('K6')">
-    <span class="znacka">◻</span>
-    <span class="bod-nazev">Faktura Breezara pro účetní</span>
-    <span class="stav-slovo">čeká na pořadí</span>
-  </div>
-  <div class="bod-detail" id="detail-K6" hidden>
-    <p>Čeká, až na něj přijde řada.</p>
-    
-  </div>
-</div>
-    </div>
-    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g1')">▲ Sbalit skupinu</div>
-  </div>
-</section>
-
-<section class="skupina" data-skupina="g2">
-  <div class="skupina-radek" data-g="g2" data-open="0" onclick="openGroup('g2')">
-    <span class="g-num">2.</span>
-    <span class="g-nazev">Už hotovo</span>
-    <span class="g-pocet">hotovo 12/12</span>
-    <span class="g-pasek">▪▪▪▪▪▪▪▪▪▪</span>
-    <span class="g-znacky"></span>
-  </div>
-  <div class="skupina-ramecek" data-g="g2" hidden>
-    <div class="skupina-hlavicka" onclick="closeGroup('g2')">
-      <span class="g-nazev">2. Už hotovo</span>
-      <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
-        onclick="event.stopPropagation(); closeGroup('g2')">✕</button>
     </div>
     <div class="body-seznam">
       
@@ -265,6 +225,30 @@ a{color:#0b3d91}
   </div>
 </div>
 
+<div class="bod" data-bod="K5" data-stav="d" data-text="titulky" id="bod-K5">
+  <div class="bod-radek" onclick="toggleBod('K5')">
+    <span class="znacka">✔</span>
+    <span class="bod-nazev">Vypnutí Smartsuppu a uložení historie</span>
+    <span class="stav-slovo">hotovo</span>
+  </div>
+  <div class="bod-detail" id="detail-K5" hidden>
+    <p>Hotovo.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="K6" data-stav="d" data-text="titulky" id="bod-K6">
+  <div class="bod-radek" onclick="toggleBod('K6')">
+    <span class="znacka">✔</span>
+    <span class="bod-nazev">Faktura Breezara pro účetní</span>
+    <span class="stav-slovo">hotovo</span>
+  </div>
+  <div class="bod-detail" id="detail-K6" hidden>
+    <p>Hotovo.</p>
+    
+  </div>
+</div>
+
 <div class="bod" data-bod="K7" data-stav="d" data-text="titulky" id="bod-K7">
   <div class="bod-radek" onclick="toggleBod('K7')">
     <span class="znacka">✔</span>
@@ -277,7 +261,7 @@ a{color:#0b3d91}
   </div>
 </div>
     </div>
-    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g2')">▲ Sbalit skupinu</div>
+    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g1')">▲ Sbalit skupinu</div>
   </div>
 </section>
 </main>
