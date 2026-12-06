@@ -76,16 +76,96 @@ a{color:#0b3d91}
 <section class="skupina" data-skupina="g1">
   <div class="skupina-radek" data-g="g1" data-open="0" onclick="openGroup('g1')">
     <span class="g-num">1.</span>
-    <span class="g-nazev">Už hotovo</span>
-    <span class="g-pocet">hotovo 14/14</span>
-    <span class="g-pasek">▪▪▪▪▪▪▪▪▪▪</span>
+    <span class="g-nazev">Co zbývá</span>
+    <span class="g-pocet">hotovo 0/5</span>
+    <span class="g-pasek">▫▫▫▫▫▫▫▫▫▫</span>
     <span class="g-znacky"></span>
   </div>
   <div class="skupina-ramecek" data-g="g1" hidden>
     <div class="skupina-hlavicka" onclick="closeGroup('g1')">
-      <span class="g-nazev">1. Už hotovo</span>
+      <span class="g-nazev">1. Co zbývá</span>
       <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
         onclick="event.stopPropagation(); closeGroup('g1')">✕</button>
+    </div>
+    <div class="body-seznam">
+      
+<div class="bod" data-bod="P2" data-stav="w" data-text="surovy" id="bod-P2">
+  <div class="bod-radek" onclick="toggleBod('P2')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Denni beh 6:20 na PC bez oken</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-P2" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="P3" data-stav="w" data-text="surovy" id="bod-P3">
+  <div class="bod-radek" onclick="toggleBod('P3')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Tydenni vyhodnoceni</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-P3" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="P4" data-stav="w" data-text="surovy" id="bod-P4">
+  <div class="bod-radek" onclick="toggleBod('P4')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Stala sada ~20 zkusebnich otazek, rozsirovana o kazdou nalezenou chybu</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-P4" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="P5" data-stav="w" data-text="surovy" id="bod-P5">
+  <div class="bod-radek" onclick="toggleBod('P5')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Hodnoceni od zakazniku a mereni nakupu po chatu</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-P5" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="P6" data-stav="w" data-text="surovy" id="bod-P6">
+  <div class="bod-radek" onclick="toggleBod('P6')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Pravidla do knihy znalosti</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-P6" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+    </div>
+    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g1')">▲ Sbalit skupinu</div>
+  </div>
+</section>
+
+<section class="skupina" data-skupina="g2">
+  <div class="skupina-radek" data-g="g2" data-open="0" onclick="openGroup('g2')">
+    <span class="g-num">2.</span>
+    <span class="g-nazev">Už hotovo</span>
+    <span class="g-pocet">hotovo 15/15</span>
+    <span class="g-pasek">▪▪▪▪▪▪▪▪▪▪</span>
+    <span class="g-znacky"></span>
+  </div>
+  <div class="skupina-ramecek" data-g="g2" hidden>
+    <div class="skupina-hlavicka" onclick="closeGroup('g2')">
+      <span class="g-nazev">2. Už hotovo</span>
+      <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
+        onclick="event.stopPropagation(); closeGroup('g2')">✕</button>
     </div>
     <div class="body-seznam">
       
@@ -256,8 +336,20 @@ a{color:#0b3d91}
     
   </div>
 </div>
+
+<div class="bod" data-bod="P1" data-stav="d" data-text="surovy" id="bod-P1">
+  <div class="bod-radek" onclick="toggleBod('P1')">
+    <span class="znacka">✔</span>
+    <span class="bod-nazev">Pravidla kontroly sepsana, cteni a signaly vyzkousene</span>
+    <span class="stav-slovo">hotovo</span>
+  </div>
+  <div class="bod-detail" id="detail-P1" hidden>
+    <p>Hotovo.</p>
+    
+  </div>
+</div>
     </div>
-    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g1')">▲ Sbalit skupinu</div>
+    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g2')">▲ Sbalit skupinu</div>
   </div>
 </section>
 </main>
