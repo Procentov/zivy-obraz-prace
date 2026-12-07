@@ -59,7 +59,7 @@ a{color:#0b3d91}
 
 <div data-pole="stav-ted">
 <h2>Stav teď</h2>
-<p class="stav-ted-prazdno">Nic teď neběží a nic nečeká na tebe.</p>
+<a class="stav-ted-item now" data-stav-ted="now" data-bod-id="P3" href="#bod-P3">▶ Tydenni vyhodnoceni</a>
 </div>
 
 <div class="legenda">
@@ -77,9 +77,9 @@ a{color:#0b3d91}
   <div class="skupina-radek" data-g="g1" data-open="0" onclick="openGroup('g1')">
     <span class="g-num">1.</span>
     <span class="g-nazev">Co zbývá</span>
-    <span class="g-pocet">hotovo 0/5</span>
+    <span class="g-pocet">hotovo 0/3</span>
     <span class="g-pasek">▫▫▫▫▫▫▫▫▫▫</span>
-    <span class="g-znacky"></span>
+    <span class="g-znacky">▶ </span>
   </div>
   <div class="skupina-ramecek" data-g="g1" hidden>
     <div class="skupina-hlavicka" onclick="closeGroup('g1')">
@@ -89,38 +89,14 @@ a{color:#0b3d91}
     </div>
     <div class="body-seznam">
       
-<div class="bod" data-bod="P2" data-stav="w" data-text="surovy" id="bod-P2">
-  <div class="bod-radek" onclick="toggleBod('P2')">
-    <span class="znacka">◻</span>
-    <span class="bod-nazev">Denni beh 6:20 na PC bez oken</span>
-    <span class="stav-slovo">čeká na pořadí</span>
-  </div>
-  <div class="bod-detail" id="detail-P2" hidden>
-    <p>Čeká, až na něj přijde řada.</p>
-    
-  </div>
-</div>
-
-<div class="bod" data-bod="P3" data-stav="w" data-text="surovy" id="bod-P3">
+<div class="bod" data-bod="P3" data-stav="n" data-text="surovy" id="bod-P3">
   <div class="bod-radek" onclick="toggleBod('P3')">
-    <span class="znacka">◻</span>
+    <span class="znacka">▶</span>
     <span class="bod-nazev">Tydenni vyhodnoceni</span>
-    <span class="stav-slovo">čeká na pořadí</span>
+    <span class="stav-slovo">teď se dělá</span>
   </div>
   <div class="bod-detail" id="detail-P3" hidden>
-    <p>Čeká, až na něj přijde řada.</p>
-    
-  </div>
-</div>
-
-<div class="bod" data-bod="P4" data-stav="w" data-text="surovy" id="bod-P4">
-  <div class="bod-radek" onclick="toggleBod('P4')">
-    <span class="znacka">◻</span>
-    <span class="bod-nazev">Stala sada ~20 zkusebnich otazek, rozsirovana o kazdou nalezenou chybu</span>
-    <span class="stav-slovo">čeká na pořadí</span>
-  </div>
-  <div class="bod-detail" id="detail-P4" hidden>
-    <p>Čeká, až na něj přijde řada.</p>
+    <p>Teď se na tom pracuje.</p>
     
   </div>
 </div>
@@ -157,7 +133,7 @@ a{color:#0b3d91}
   <div class="skupina-radek" data-g="g2" data-open="0" onclick="openGroup('g2')">
     <span class="g-num">2.</span>
     <span class="g-nazev">Už hotovo</span>
-    <span class="g-pocet">hotovo 15/15</span>
+    <span class="g-pocet">hotovo 17/17</span>
     <span class="g-pasek">▪▪▪▪▪▪▪▪▪▪</span>
     <span class="g-znacky"></span>
   </div>
@@ -344,6 +320,30 @@ a{color:#0b3d91}
     <span class="stav-slovo">hotovo</span>
   </div>
   <div class="bod-detail" id="detail-P1" hidden>
+    <p>Hotovo.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="P2" data-stav="d" data-text="surovy" id="bod-P2">
+  <div class="bod-radek" onclick="toggleBod('P2')">
+    <span class="znacka">✔</span>
+    <span class="bod-nazev">Denni beh 6:20 na PC bez oken</span>
+    <span class="stav-slovo">hotovo</span>
+  </div>
+  <div class="bod-detail" id="detail-P2" hidden>
+    <p>Hotovo.</p>
+    
+  </div>
+</div>
+
+<div class="bod" data-bod="P4" data-stav="d" data-text="surovy" id="bod-P4">
+  <div class="bod-radek" onclick="toggleBod('P4')">
+    <span class="znacka">✔</span>
+    <span class="bod-nazev">Stala sada ~20 zkusebnich otazek, rozsirovana o kazdou nalezenou chybu</span>
+    <span class="stav-slovo">hotovo</span>
+  </div>
+  <div class="bod-detail" id="detail-P4" hidden>
     <p>Hotovo.</p>
     
   </div>
