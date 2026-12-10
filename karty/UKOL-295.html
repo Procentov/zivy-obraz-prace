@@ -240,6 +240,38 @@ a{color:#0b3d91}
     <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g3')">▲ Sbalit skupinu</div>
   </div>
 </section>
+
+<section class="skupina" data-skupina="g4">
+  <div class="skupina-radek" data-g="g4" data-open="0" onclick="openGroup('g4')">
+    <span class="g-num">4.</span>
+    <span class="g-nazev">Co zbývá</span>
+    <span class="g-pocet">hotovo 0/1</span>
+    <span class="g-pasek">▫▫▫▫▫▫▫▫▫▫</span>
+    <span class="g-znacky"></span>
+  </div>
+  <div class="skupina-ramecek" data-g="g4" hidden>
+    <div class="skupina-hlavicka" onclick="closeGroup('g4')">
+      <span class="g-nazev">4. Co zbývá</span>
+      <button type="button" class="krizek" data-zavrit aria-label="Zavřít skupinu"
+        onclick="event.stopPropagation(); closeGroup('g4')">✕</button>
+    </div>
+    <div class="body-seznam">
+      
+<div class="bod" data-bod="K9-331" data-stav="w" data-text="surovy" id="bod-K9-331">
+  <div class="bod-radek" onclick="toggleBod('K9-331')">
+    <span class="znacka">◻</span>
+    <span class="bod-nazev">Prejimka stanoviste 9</span>
+    <span class="stav-slovo">čeká na pořadí</span>
+  </div>
+  <div class="bod-detail" id="detail-K9-331" hidden>
+    <p>Čeká, až na něj přijde řada.</p>
+    
+  </div>
+</div>
+    </div>
+    <div class="pruh-sbalit" data-sbalit onclick="closeGroup('g4')">▲ Sbalit skupinu</div>
+  </div>
+</section>
 </main>
 <script>
 function openGroup(id){
